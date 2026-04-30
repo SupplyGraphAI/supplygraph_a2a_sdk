@@ -797,3 +797,229 @@ data_support (array)
 
 ---
 
+
+# **5. Appendix: Data Inventory**
+
+This inventory lists the main data types available through this API.
+It covers enterprise-level, event-level, node-level, path-level, pricing, sensitivity analysis, and decision-support data.
+
+---
+
+## **A1 Enterprise-Level Risk Summary**
+
+* Overall enterprise risk score
+* Risk level (low / medium / high / critical)
+* Risk trend (increasing / decreasing / stable)
+* Magnitude of risk change
+* Enterprise confidence level
+* Change in confidence
+* Risk propagation position
+* First impact time on the enterprise
+* Estimated time for risk to reach the enterprise
+* Estimated duration of the risk
+* Number of active risk events
+* Number of high-risk events
+* Number of critical-risk events
+
+---
+
+## **A2 Risk Event List**
+
+* Event ID
+* Event name
+* Event summary
+* Event type (policy / raw materials / factory / logistics / price / geopolitics, etc.)
+* Occurrence time
+* Location of occurrence
+* Event stage (expectation / implementation / market validation)
+* Event status (active / inactive)
+* Direction of impact (increasing / easing)
+* Impact intensity
+* Event confidence level
+* Change in confidence
+* Historical warning rounds
+* Last updated time
+
+---
+
+## **A3 Key Risk Events (Top Events)**
+
+* Top event list
+* Enterprise risk value for each event
+* Risk change for each event
+* Confidence level for each event
+* Estimated impact time for each event
+* Contribution of each event to overall enterprise risk
+* Dominant path identifier
+* Event priority ranking
+
+---
+
+## **A4 Affected Product Node List**
+
+* Product name
+* Product type (raw material / intermediate goods / components / consumables)
+* Supply chain tier (upstream / raw material / midstream / downstream)
+* Node risk value
+* Risk change
+* Risk direction (increasing / easing)
+* Node confidence level
+* Whether threshold is exceeded
+* Estimated risk arrival time
+* Number of associated events
+* List of associated events
+
+---
+
+## **A5 Key Risk Nodes (Top Nodes)**
+
+* Top node list
+* Risk value of each node
+* Risk change of each node
+* Confidence level of each node
+* Contribution weight of each node to enterprise risk
+* Node position (upstream / midstream / downstream)
+* Associated key path
+
+---
+
+## **A6 Risk Transmission Paths**
+
+* Source event
+* Dominant path identifier
+* Sequence of nodes along the path
+* Path length
+* Path risk value
+* Path confidence level
+* Estimated impact time of the path
+
+Each node includes:
+
+* Node risk value
+* Node weight
+* Node confidence level
+* Estimated arrival time at the node
+
+---
+
+## **A7 Industrial Product Pricing Data**
+
+* Product name
+* Current price
+* Price unit
+* Price time series
+* Price change magnitude
+* Price trend (increasing / decreasing / volatile)
+* Price change compared to previous round
+* Price-risk consistency indicator
+
+---
+
+## **A8 Risk Interpretation and Data Support**
+
+* Event evolution timeline
+* Risk source
+* Risk stage assessment
+* Risk transmission path explanation
+* Key node impacts
+
+Data signals include:
+
+* Price signals
+
+* Supply signals
+
+* Market signals
+
+* Multi-source consistency assessment
+
+Enterprise impact includes:
+
+* Current status
+* Estimated impact time
+* Impact type (cost / supply / delivery / profit)
+
+---
+
+## **A9 Actionable Recommendation Data**
+
+* List of actionable recommendations
+
+Each recommendation includes:
+
+* Action content
+
+* Reason for recommendation
+
+* Supporting data
+
+* Priority level
+
+* Execution difficulty
+
+* Expected mitigation effect
+
+* Associated nodes or products
+
+* Related risk events
+
+---
+
+## **A10 Historical Warnings and Trend Data**
+
+* Multi-round warning time series
+
+Each round includes:
+
+* Risk value
+
+* Risk change
+
+* Confidence level
+
+* Change in confidence
+
+* Risk trend (increasing / decreasing / volatile)
+
+* Event deactivation status
+
+---
+
+## **A11 Price Sensitivity and Enterprise Impact Analysis Data**
+
+Data sources include:
+
+* Enterprise financial data
+
+* Product dependency graph
+
+* Industry empirical models
+
+* Product name
+
+* Price change assumption (default: +10%)
+
+Enterprise impact includes:
+
+* Revenue impact
+* Profit impact
+* Sales volume impact
+
+Cost structure includes:
+
+* Cost share
+* Cost pass-through ratio
+* Cost pass-through lag time
+
+Substitution and buffering capacity includes:
+
+* Substitutability
+* Substitution difficulty
+* Inventory buffer days
+
+Risk exposure intensity includes:
+
+* Profit sensitivity coefficient
+* Contribution weight to enterprise risk
+
+---
