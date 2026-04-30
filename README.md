@@ -4,7 +4,7 @@
 ## 1. Initialize Client
 
 ```python
-from supplygraphai_a2a_sdk import AgentClient
+from supplygraphai_a2a_sdk import  AgentClient
 
 client = AgentClient(
     api_key="YOUR_API_KEY",
