@@ -568,7 +568,7 @@ Each warning result contains the following **7 core sections**:
 
 ---
 
-# **4.3 Response Field Description**
+## **4.3 Response Field Description**
 
 ---
 
